@@ -1,0 +1,2 @@
+Welcome to the cz2048 wiki!
+![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1517565789761&di=aa5fa9b422f9d0ca96e228c92533ac31&imgtype=0&src=http%3A%2F%2Fimg.zcool.cn%2Fcommunity%2F01611357e7a1c30000012e7ef8d035.jpg%401280w_1l_2o_100sh.jpg)
